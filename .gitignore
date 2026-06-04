@@ -1,0 +1,7 @@
+addressbook
+a.out
+*.o
+contacts.csv
+.DS_Store
+*.swp
+.vscode/
